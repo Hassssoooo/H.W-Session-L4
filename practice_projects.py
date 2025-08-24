@@ -1,7 +1,7 @@
 """
 Level 4 - Session 1: Practice Quiz
 ==================================
-Complete these exercises to test your understanding.
+Could you complete these exercises to test your understanding?
 """
 
 print("LEVEL 4 - PRACTICE QUIZ")
@@ -69,3 +69,4 @@ print("\n7. Check if a number is prime:")
 def is_prime(n):
     # Write your code here:
     pass
+
